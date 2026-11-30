@@ -3,46 +3,30 @@
 🚧 Staging: aerodromes-staging.json
 ------------------------------------------------------------
 📊 Summary:
-   Production aerodromes: 19828
-   Staging aerodromes: 19832
+   Production aerodromes: 19832
+   Staging aerodromes: 19836
    Net change: +4
 
-✅ NEW AERODROMES (7):
-   + KELT: William B Greene Jr Regional Airport (US)
-   + NTHF: Afareaitu CHT Heiport (PF)
-   + NTHP: Taaone Hospital Helistop (PF)
-   + NTHV: Taravao Hospital Heliport (PF)
-   + SLFN: Finlandia Airport (BO)
-   + SLGG: Guayabas Guayacanes BBA Airstrip (BO)
-   + SLTP: Tarope Airstrip (BO)
+✅ NEW AERODROMES (5):
+   + EGDI: RNAS Merryfield (GB)
+   + KNCL: Comlantflt Heliport (US)
+   + SWMP: Paladino Heliport (BR)
+   + SWMS: Monte Sinai III Helistop (BR)
+   + ZSZF: Zaozhuang Yiyun Airport (CN)
 
-❌ REMOVED AERODROMES (3):
-   - EGCH: Holyhead Heliport (GB)
-   - MYCS: Cay Sal Airport (BS)
-   - SNCV: Campina Verde Airport (BR)
+❌ REMOVED AERODROMES (1):
+   - EGDW: RNAS Merryfield (GB)
 
-🔄 CHANGED AERODROMES (9):
-   ~ LKKT: Klatovy - Josef Hubáč Airfield
-     name: 'Klatovy Josef Hubáč Airfield' → 'Klatovy - Josef Hubáč Airfield'
-   ~ SNDK: C.T.O Itaú Helistops
-     name: 'C.T.O Itaú Heliport' → 'C.T.O Itaú Helistops'
-   ~ SNDM: Karina Helistop
-     name: 'Karina Heliport' → 'Karina Helistop'
-   ~ SNDN: Cemaden - CIGE Helistop
-     name: 'Cemaden - CIGE Heliport' → 'Cemaden - CIGE Helistop'
-   ~ SNDT: Juscelino Kubitschek Airport
-     name: 'Diamantina Airport' → 'Juscelino Kubitschek Airport'
-   ~ SNDU: Ponta do Sol Airport
-     name: 'Ponta Do Sol Airport' → 'Ponta do Sol Airport'
-   ~ SNDV: Brigadeiro Antônio Cabral Airport
-     name: 'Brigadeiro Cabral Airport' → 'Brigadeiro Antônio Cabral Airport'
-   ~ SNVY: Fazenda Ouro Verde Airport
-     name: 'Aeródromo de  Fazenda Ouro Verde' → 'Fazenda Ouro Verde Airport'
-   ~ SNWJ: Fazenda Rancho Grande Airport
-     name: 'Fazenda Rancho Alegre Airport' → 'Fazenda Rancho Grande Airport'
+🔄 CHANGED AERODROMES (3):
+   ~ KCOS: Colorado Springs Airport
+     name: 'City of Colorado Springs Municipal Airport' → 'Colorado Springs Airport'
+   ~ YKDD: Gudai Darri Mine Airport
+     name: 'Koodaideri Mine Airport' → 'Gudai Darri Mine Airport'
+   ~ ZBHH: Hohhot Shengle International Airport
+     name: 'Hohhot Baita International Airport' → 'Hohhot Shengle International Airport'
 
-🕐 Staging last updated: 2026-11-23T17:38:35
-🕐 Production last updated: 2026-11-16T15:10:08
+🕐 Staging last updated: 2026-11-30T18:41:01
+🕐 Production last updated: 2026-11-23T17:38:35
 ------------------------------------------------------------
-📋 Total changes: 19
+📋 Total changes: 9
 💡 To release these changes, run: python3 release.py

@@ -1,7 +1,7 @@
 {
-  "version": "1.0.79",
-  "last_updated": "2026-11-23T17:38:35",
-  "total_count": 19832,
+  "version": "1.0.80",
+  "last_updated": "2026-11-30T18:41:01",
+  "total_count": 19836,
   "aerodromes": [
     {
       "icao": "AAXX",
@@ -12214,6 +12214,12 @@
       "timezone": "Europe/London"
     },
     {
+      "icao": "EGDI",
+      "name": "RNAS Merryfield",
+      "country": "GB",
+      "timezone": "Europe/London"
+    },
+    {
       "icao": "EGDJ",
       "name": "Upavon Aerodrome",
       "country": "GB",
@@ -12246,12 +12252,6 @@
     {
       "icao": "EGDR",
       "name": "RNAS Culdrose",
-      "country": "GB",
-      "timezone": "Europe/London"
-    },
-    {
-      "icao": "EGDW",
-      "name": "RNAS Merryfield",
       "country": "GB",
       "timezone": "Europe/London"
     },
@@ -32213,7 +32213,7 @@
     },
     {
       "icao": "KCOS",
-      "name": "City of Colorado Springs Municipal Airport",
+      "name": "Colorado Springs Airport",
       "country": "US",
       "timezone": "America/Denver"
     },
@@ -38484,6 +38484,12 @@
     {
       "icao": "KNCA",
       "name": "MCAS New River / McCutcheon Field",
+      "country": "US",
+      "timezone": "America/New_York"
+    },
+    {
+      "icao": "KNCL",
+      "name": "Comlantflt Heliport",
       "country": "US",
       "timezone": "America/New_York"
     },
@@ -93490,8 +93496,20 @@
       "timezone": "America/Sao_Paulo"
     },
     {
+      "icao": "SWMP",
+      "name": "Paladino Heliport",
+      "country": "BR",
+      "timezone": "America/Sao_Paulo"
+    },
+    {
       "icao": "SWMQ",
       "name": "Fazenda Muiraquitã Airport",
+      "country": "BR",
+      "timezone": "America/Sao_Paulo"
+    },
+    {
+      "icao": "SWMS",
+      "name": "Monte Sinai III Helistop",
       "country": "BR",
       "timezone": "America/Sao_Paulo"
     },
@@ -110087,7 +110105,7 @@
     },
     {
       "icao": "YKDD",
-      "name": "Koodaideri Mine Airport",
+      "name": "Gudai Darri Mine Airport",
       "country": "AU",
       "timezone": "Australia/Sydney"
     },
@@ -117005,7 +117023,7 @@
     },
     {
       "icao": "ZBHH",
-      "name": "Hohhot Baita International Airport",
+      "name": "Hohhot Shengle International Airport",
       "country": "CN",
       "timezone": "Asia/Shanghai"
     },
@@ -118308,6 +118326,12 @@
     {
       "icao": "ZSYW",
       "name": "Yiwu Airport",
+      "country": "CN",
+      "timezone": "Asia/Shanghai"
+    },
+    {
+      "icao": "ZSZF",
+      "name": "Zaozhuang Yiyun Airport",
       "country": "CN",
       "timezone": "Asia/Shanghai"
     },
