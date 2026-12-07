@@ -1,7 +1,7 @@
 {
-  "version": "1.0.80",
-  "last_updated": "2026-11-30T18:41:01",
-  "total_count": 19836,
+  "version": "1.0.81",
+  "last_updated": "2026-12-07T18:45:24",
+  "total_count": 19838,
   "aerodromes": [
     {
       "icao": "AAXX",
@@ -14344,12 +14344,6 @@
       "timezone": "Europe/Dublin"
     },
     {
-      "icao": "EIMS",
-      "name": "Mountshannon Seaplane Base",
-      "country": "IE",
-      "timezone": "Europe/Dublin"
-    },
-    {
       "icao": "EINC",
       "name": "Newcastle Aerodrome",
       "country": "IE",
@@ -15233,7 +15227,7 @@
     },
     {
       "icao": "ENGM",
-      "name": "Oslo-Gardermoen International Airport",
+      "name": "Oslo Airport",
       "country": "NO",
       "timezone": "Europe/Oslo"
     },
@@ -46085,7 +46079,7 @@
     },
     {
       "icao": "LFIL",
-      "name": "Rion Des Landes Airfield",
+      "name": "Rion des Landes Airfield",
       "country": "FR",
       "timezone": "Europe/Paris"
     },
@@ -46115,7 +46109,7 @@
     },
     {
       "icao": "LFIT",
-      "name": "Aérodrome de Toulouse Bourg-Saint-Bernard",
+      "name": "Toulouse - Bourg-Saint-Bernard Aerodrome",
       "country": "FR",
       "timezone": "Europe/Paris"
     },
@@ -67121,7 +67115,7 @@
     },
     {
       "icao": "SBBP",
-      "name": "Estadual Arthur Siqueira Airport",
+      "name": "Arthur Siqueira State Airport",
       "country": "BR",
       "timezone": "America/Sao_Paulo"
     },
@@ -86056,6 +86050,12 @@
       "timezone": "America/Sao_Paulo"
     },
     {
+      "icao": "SNZF",
+      "name": "AFG II Airport",
+      "country": "BR",
+      "timezone": "America/Sao_Paulo"
+    },
+    {
       "icao": "SNZG",
       "name": "Fazenda São Benedito Airport",
       "country": "BR",
@@ -96006,6 +96006,12 @@
     {
       "icao": "UEEG",
       "name": "Chagda Airport",
+      "country": "RU",
+      "timezone": "Europe/Moscow"
+    },
+    {
+      "icao": "UEEH",
+      "name": "Berdigestyakh Airfield",
       "country": "RU",
       "timezone": "Europe/Moscow"
     },
@@ -116646,6 +116652,12 @@
     {
       "icao": "YXUS",
       "name": "Muswellbrook Hospital Heliport",
+      "country": "AU",
+      "timezone": "Australia/Sydney"
+    },
+    {
+      "icao": "YXVH",
+      "name": "Victorian Heart Hospital Melbourne Helistop.",
       "country": "AU",
       "timezone": "Australia/Sydney"
     },

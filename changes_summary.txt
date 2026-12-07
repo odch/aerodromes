@@ -3,30 +3,30 @@
 🚧 Staging: aerodromes-staging.json
 ------------------------------------------------------------
 📊 Summary:
-   Production aerodromes: 19832
-   Staging aerodromes: 19836
-   Net change: +4
+   Production aerodromes: 19836
+   Staging aerodromes: 19838
+   Net change: +2
 
-✅ NEW AERODROMES (5):
-   + EGDI: RNAS Merryfield (GB)
-   + KNCL: Comlantflt Heliport (US)
-   + SWMP: Paladino Heliport (BR)
-   + SWMS: Monte Sinai III Helistop (BR)
-   + ZSZF: Zaozhuang Yiyun Airport (CN)
+✅ NEW AERODROMES (3):
+   + SNZF: AFG II Airport (BR)
+   + UEEH: Berdigestyakh Airfield (RU)
+   + YXVH: Victorian Heart Hospital Melbourne Helistop. (AU)
 
 ❌ REMOVED AERODROMES (1):
-   - EGDW: RNAS Merryfield (GB)
+   - EIMS: Mountshannon Seaplane Base (IE)
 
-🔄 CHANGED AERODROMES (3):
-   ~ KCOS: Colorado Springs Airport
-     name: 'City of Colorado Springs Municipal Airport' → 'Colorado Springs Airport'
-   ~ YKDD: Gudai Darri Mine Airport
-     name: 'Koodaideri Mine Airport' → 'Gudai Darri Mine Airport'
-   ~ ZBHH: Hohhot Shengle International Airport
-     name: 'Hohhot Baita International Airport' → 'Hohhot Shengle International Airport'
+🔄 CHANGED AERODROMES (4):
+   ~ ENGM: Oslo Airport
+     name: 'Oslo-Gardermoen International Airport' → 'Oslo Airport'
+   ~ LFIL: Rion des Landes Airfield
+     name: 'Rion Des Landes Airfield' → 'Rion des Landes Airfield'
+   ~ LFIT: Toulouse - Bourg-Saint-Bernard Aerodrome
+     name: 'Aérodrome de Toulouse Bourg-Saint-Bernard' → 'Toulouse - Bourg-Saint-Bernard Aerodrome'
+   ~ SBBP: Arthur Siqueira State Airport
+     name: 'Estadual Arthur Siqueira Airport' → 'Arthur Siqueira State Airport'
 
-🕐 Staging last updated: 2026-11-30T18:41:01
-🕐 Production last updated: 2026-11-23T17:38:35
+🕐 Staging last updated: 2026-12-07T18:45:24
+🕐 Production last updated: 2026-11-30T18:41:01
 ------------------------------------------------------------
-📋 Total changes: 9
+📋 Total changes: 8
 💡 To release these changes, run: python3 release.py
