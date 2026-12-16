@@ -1,6 +1,6 @@
 {
-  "version": "1.0.82",
-  "last_updated": "2026-12-07T18:45:24",
+  "version": "1.0.83",
+  "last_updated": "2026-12-15T00:55:15",
   "total_count": 19838,
   "aerodromes": [
     {
@@ -98140,6 +98140,12 @@
       "timezone": "Europe/Moscow"
     },
     {
+      "icao": "UOHE",
+      "name": "Kheta Helipad",
+      "country": "RU",
+      "timezone": "Europe/Moscow"
+    },
+    {
       "icao": "UOHH",
       "name": "Khatanga Airport",
       "country": "RU",
@@ -99226,14 +99232,20 @@
       "timezone": "Asia/Tashkent"
     },
     {
+      "icao": "UZFK",
+      "name": "Kokand Airport",
+      "country": "UZ",
+      "timezone": "Asia/Tashkent"
+    },
+    {
       "icao": "UZFN",
       "name": "Namangan International Airport",
       "country": "UZ",
       "timezone": "Asia/Tashkent"
     },
     {
-      "icao": "UZKK",
-      "name": "Kokand Airport",
+      "icao": "UZNK",
+      "name": "Kunkhodzha Airport",
       "country": "UZ",
       "timezone": "Asia/Tashkent"
     },
@@ -99268,12 +99280,6 @@
       "timezone": "Asia/Tashkent"
     },
     {
-      "icao": "UZSH",
-      "name": "Shahrisabz Airport",
-      "country": "UZ",
-      "timezone": "Asia/Tashkent"
-    },
-    {
       "icao": "UZSK",
       "name": "Karshi Airport",
       "country": "UZ",
@@ -99282,12 +99288,6 @@
     {
       "icao": "UZSL",
       "name": "Karshi-Khanabad Air Base",
-      "country": "UZ",
-      "timezone": "Asia/Tashkent"
-    },
-    {
-      "icao": "UZSM",
-      "name": "Tandy Bulak Airport",
       "country": "UZ",
       "timezone": "Asia/Tashkent"
     },
@@ -99322,12 +99322,6 @@
       "timezone": "Asia/Tashkent"
     },
     {
-      "icao": "UZSU",
-      "name": "Uchkuduk Airport",
-      "country": "UZ",
-      "timezone": "Asia/Tashkent"
-    },
-    {
       "icao": "UZTC",
       "name": "Chirchik Air Base",
       "country": "UZ",
@@ -99335,7 +99329,13 @@
     },
     {
       "icao": "UZTP",
-      "name": "Tashkent-Khumo International Airport",
+      "name": "Tashkent-Humo International Airport",
+      "country": "UZ",
+      "timezone": "Asia/Tashkent"
+    },
+    {
+      "icao": "UZTS",
+      "name": "Syrdarya Airport",
       "country": "UZ",
       "timezone": "Asia/Tashkent"
     },
@@ -119032,5 +119032,5 @@
       "timezone": "Asia/Shanghai"
     }
   ],
-  "released_at": "2026-12-09T02:34:00"
+  "released_at": "2026-12-16T08:01:44"
 }
