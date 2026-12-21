@@ -4,27 +4,30 @@
 ------------------------------------------------------------
 📊 Summary:
    Production aerodromes: 19838
-   Staging aerodromes: 19838
-   Net change: +0
+   Staging aerodromes: 19841
+   Net change: +3
 
 ✅ NEW AERODROMES (4):
-   + UOHE: Kheta Helipad (RU)
-   + UZFK: Kokand Airport (UZ)
-   + UZNK: Kunkhodzha Airport (UZ)
-   + UZTS: Syrdarya Airport (UZ)
+   + DIFK: Ferkessédougou Airport [CLOSED] (CI)
+   + OOAD: Adam Airport (OM)
+   + OOJN: Jarf North Airfield (OM)
+   + WAJP: Oklip Airstrip (ID)
 
-❌ REMOVED AERODROMES (4):
-   - UZKK: Kokand Airport (UZ)
-   - UZSH: Shahrisabz Airport (UZ)
-   - UZSM: Tandy Bulak Airport (UZ)
-   - UZSU: Uchkuduk Airport (UZ)
+❌ REMOVED AERODROMES (1):
+   - KOEA: O'Neal Airport (US)
 
-🔄 CHANGED AERODROMES (1):
-   ~ UZTP: Tashkent-Humo International Airport
-     name: 'Tashkent-Khumo International Airport' → 'Tashkent-Humo International Airport'
+🔄 CHANGED AERODROMES (4):
+   ~ SBTS: Óbidos/Tiriós Airport
+     name: 'Tiriós Airport' → 'Óbidos/Tiriós Airport'
+   ~ SECO: Francisco de Orellana Airport
+     name: 'Francisco De Orellana Airport' → 'Francisco de Orellana Airport'
+   ~ SNTI: Óbidos Airport
+     name: 'Óbidos Municipal Airport' → 'Óbidos Airport'
+   ~ YBGD: Boolgeeda Airport
+     name: 'Boolgeeda' → 'Boolgeeda Airport'
 
-🕐 Staging last updated: 2026-12-15T00:55:15
-🕐 Production last updated: 2026-12-07T18:45:24
+🕐 Staging last updated: 2026-12-21T14:34:08
+🕐 Production last updated: 2026-12-15T00:55:15
 ------------------------------------------------------------
 📋 Total changes: 9
 💡 To release these changes, run: python3 release.py

@@ -1,7 +1,7 @@
 {
-  "version": "1.0.82",
-  "last_updated": "2026-12-15T00:55:15",
-  "total_count": 19838,
+  "version": "1.0.83",
+  "last_updated": "2026-12-21T14:34:08",
+  "total_count": 19841,
   "aerodromes": [
     {
       "icao": "AAXX",
@@ -7068,6 +7068,12 @@
     {
       "icao": "DIDL",
       "name": "Daloa Airport",
+      "country": "CI",
+      "timezone": "Africa/Abidjan"
+    },
+    {
+      "icao": "DIFK",
+      "name": "Ferkessédougou Airport [CLOSED]",
       "country": "CI",
       "timezone": "Africa/Abidjan"
     },
@@ -38902,12 +38908,6 @@
       "timezone": "America/New_York"
     },
     {
-      "icao": "KOEA",
-      "name": "O'Neal Airport",
-      "country": "US",
-      "timezone": "America/New_York"
-    },
-    {
       "icao": "KOEB",
       "name": "Branch County Memorial Airport",
       "country": "US",
@@ -61516,6 +61516,12 @@
       "timezone": "Asia/Dubai"
     },
     {
+      "icao": "OOAD",
+      "name": "Adam Airport",
+      "country": "OM",
+      "timezone": "Asia/Muscat"
+    },
+    {
       "icao": "OOBB",
       "name": "Butabul Airport",
       "country": "OM",
@@ -61572,6 +61578,12 @@
     {
       "icao": "OOJA",
       "name": "Ja'Aluni Airport",
+      "country": "OM",
+      "timezone": "Asia/Muscat"
+    },
+    {
+      "icao": "OOJN",
+      "name": "Jarf North Airfield",
       "country": "OM",
       "timezone": "Asia/Muscat"
     },
@@ -68183,7 +68195,7 @@
     },
     {
       "icao": "SBTS",
-      "name": "Tiriós Airport",
+      "name": "Óbidos/Tiriós Airport",
       "country": "BR",
       "timezone": "America/Belem"
     },
@@ -73595,7 +73607,7 @@
     },
     {
       "icao": "SECO",
-      "name": "Francisco De Orellana Airport",
+      "name": "Francisco de Orellana Airport",
       "country": "EC",
       "timezone": "America/Guayaquil"
     },
@@ -85475,7 +85487,7 @@
     },
     {
       "icao": "SNTI",
-      "name": "Óbidos Municipal Airport",
+      "name": "Óbidos Airport",
       "country": "BR",
       "timezone": "America/Sao_Paulo"
     },
@@ -102928,6 +102940,12 @@
       "timezone": "Asia/Jakarta"
     },
     {
+      "icao": "WAJP",
+      "name": "Oklip Airstrip",
+      "country": "ID",
+      "timezone": "Asia/Jakarta"
+    },
+    {
       "icao": "WAJS",
       "name": "Senggeh Airport",
       "country": "ID",
@@ -106115,7 +106133,7 @@
     },
     {
       "icao": "YBGD",
-      "name": "Boolgeeda",
+      "name": "Boolgeeda Airport",
       "country": "AU",
       "timezone": "Australia/Sydney"
     },
