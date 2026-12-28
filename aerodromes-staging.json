@@ -1,7 +1,7 @@
 {
-  "version": "1.0.83",
-  "last_updated": "2026-12-21T14:34:08",
-  "total_count": 19841,
+  "version": "1.0.84",
+  "last_updated": "2026-12-28T15:50:55",
+  "total_count": 19850,
   "aerodromes": [
     {
       "icao": "AAXX",
@@ -1648,6 +1648,12 @@
       "timezone": "Pacific/Port_Moresby"
     },
     {
+      "icao": "AYNK",
+      "name": "Nomaneneng Airstrip",
+      "country": "PG",
+      "timezone": "Pacific/Port_Moresby"
+    },
+    {
       "icao": "AYNM",
       "name": "Kasonombe Airport",
       "country": "PG",
@@ -2050,6 +2056,12 @@
       "timezone": "Pacific/Port_Moresby"
     },
     {
+      "icao": "AYRQ",
+      "name": "Rum Airstrip",
+      "country": "PG",
+      "timezone": "Pacific/Port_Moresby"
+    },
+    {
       "icao": "AYRR",
       "name": "Tiri Airstrip",
       "country": "PG",
@@ -2058,6 +2070,12 @@
     {
       "icao": "AYRT",
       "name": "Kirinbit Airstrip",
+      "country": "PG",
+      "timezone": "Pacific/Port_Moresby"
+    },
+    {
+      "icao": "AYRU",
+      "name": "Noru Airstrip",
       "country": "PG",
       "timezone": "Pacific/Port_Moresby"
     },
@@ -2758,8 +2776,20 @@
       "timezone": "Pacific/Port_Moresby"
     },
     {
+      "icao": "AYYF",
+      "name": "Yamuk Airstrip",
+      "country": "PG",
+      "timezone": "Pacific/Port_Moresby"
+    },
+    {
       "icao": "AYYG",
       "name": "Yemin Airstrip",
+      "country": "PG",
+      "timezone": "Pacific/Port_Moresby"
+    },
+    {
+      "icao": "AYYH",
+      "name": "Yanebi Airstrip",
       "country": "PG",
       "timezone": "Pacific/Port_Moresby"
     },
@@ -2844,6 +2874,12 @@
     {
       "icao": "AYYW",
       "name": "Yawan Airstrip",
+      "country": "PG",
+      "timezone": "Pacific/Port_Moresby"
+    },
+    {
+      "icao": "AYYX",
+      "name": "Yalum Airstrip",
       "country": "PG",
       "timezone": "Pacific/Port_Moresby"
     },
@@ -23242,8 +23278,8 @@
       "timezone": "Africa/Harare"
     },
     {
-      "icao": "FVED",
-      "name": "Eduan Airport",
+      "icao": "FVEF",
+      "name": "Wakefield Airstrip",
       "country": "ZW",
       "timezone": "Africa/Harare"
     },
@@ -23256,12 +23292,6 @@
     {
       "icao": "FVFG",
       "name": "Fothergill Airport",
-      "country": "ZW",
-      "timezone": "Africa/Harare"
-    },
-    {
-      "icao": "FVFI",
-      "name": "Filabusi Airport",
       "country": "ZW",
       "timezone": "Africa/Harare"
     },
@@ -23280,6 +23310,12 @@
     {
       "icao": "FVGG",
       "name": "Gachegache Airport",
+      "country": "ZW",
+      "timezone": "Africa/Harare"
+    },
+    {
+      "icao": "FVGM",
+      "name": "Mhangura Airport",
       "country": "ZW",
       "timezone": "Africa/Harare"
     },
@@ -23316,6 +23352,12 @@
     {
       "icao": "FVHY",
       "name": "Hippo Valley Airport",
+      "country": "ZW",
+      "timezone": "Africa/Harare"
+    },
+    {
+      "icao": "FVIO",
+      "name": "Inkomo Airport",
       "country": "ZW",
       "timezone": "Africa/Harare"
     },
@@ -27431,7 +27473,7 @@
     },
     {
       "icao": "HANG",
-      "name": "Negele Airport",
+      "name": "Negele Borena Geda Airport",
       "country": "ET",
       "timezone": "Africa/Addis_Ababa"
     },
@@ -97210,6 +97252,12 @@
       "timezone": "Europe/Kiev"
     },
     {
+      "icao": "UKBE",
+      "name": "Pekari Heliport",
+      "country": "UA",
+      "timezone": "Europe/Kiev"
+    },
+    {
       "icao": "UKBH",
       "name": "Korshun Shevchenkovskiy Airfield",
       "country": "UA",
@@ -97318,6 +97366,12 @@
       "timezone": "Europe/Kiev"
     },
     {
+      "icao": "UKHK",
+      "name": "Kakhnovka Airfield",
+      "country": "UA",
+      "timezone": "Europe/Kiev"
+    },
+    {
       "icao": "UKHP",
       "name": "Suprunovka Airport",
       "country": "UA",
@@ -97332,12 +97386,6 @@
     {
       "icao": "UKIN",
       "name": "Haisyn Airfield",
-      "country": "UA",
-      "timezone": "Europe/Kiev"
-    },
-    {
-      "icao": "UKKA",
-      "name": "Kacha Air Base",
       "country": "UA",
       "timezone": "Europe/Kiev"
     },
@@ -105242,6 +105290,12 @@
       "name": "Lebyazhye Air Base",
       "country": "RU",
       "timezone": "Europe/Moscow"
+    },
+    {
+      "icao": "XXXX",
+      "name": "North Pole Santa Airport",
+      "country": "GL",
+      "timezone": "America/Godthab"
     },
     {
       "icao": "YAAL",

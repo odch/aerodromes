@@ -3,31 +3,35 @@
 🚧 Staging: aerodromes-staging.json
 ------------------------------------------------------------
 📊 Summary:
-   Production aerodromes: 19838
-   Staging aerodromes: 19841
-   Net change: +3
+   Production aerodromes: 19841
+   Staging aerodromes: 19850
+   Net change: +9
 
-✅ NEW AERODROMES (4):
-   + DIFK: Ferkessédougou Airport [CLOSED] (CI)
-   + OOAD: Adam Airport (OM)
-   + OOJN: Jarf North Airfield (OM)
-   + WAJP: Oklip Airstrip (ID)
+✅ NEW AERODROMES (12):
+   + AYNK: Nomaneneng Airstrip (PG)
+   + AYRQ: Rum Airstrip (PG)
+   + AYRU: Noru Airstrip (PG)
+   + AYYF: Yamuk Airstrip (PG)
+   + AYYH: Yanebi Airstrip (PG)
+   + AYYX: Yalum Airstrip (PG)
+   + FVEF: Wakefield Airstrip (ZW)
+   + FVGM: Mhangura Airport (ZW)
+   + FVIO: Inkomo Airport (ZW)
+   + UKBE: Pekari Heliport (UA)
+   + UKHK: Kakhnovka Airfield (UA)
+   + XXXX: North Pole Santa Airport (GL)
 
-❌ REMOVED AERODROMES (1):
-   - KOEA: O'Neal Airport (US)
+❌ REMOVED AERODROMES (3):
+   - FVED: Eduan Airport (ZW)
+   - FVFI: Filabusi Airport (ZW)
+   - UKKA: Kacha Air Base (UA)
 
-🔄 CHANGED AERODROMES (4):
-   ~ SBTS: Óbidos/Tiriós Airport
-     name: 'Tiriós Airport' → 'Óbidos/Tiriós Airport'
-   ~ SECO: Francisco de Orellana Airport
-     name: 'Francisco De Orellana Airport' → 'Francisco de Orellana Airport'
-   ~ SNTI: Óbidos Airport
-     name: 'Óbidos Municipal Airport' → 'Óbidos Airport'
-   ~ YBGD: Boolgeeda Airport
-     name: 'Boolgeeda' → 'Boolgeeda Airport'
+🔄 CHANGED AERODROMES (1):
+   ~ HANG: Negele Borena Geda Airport
+     name: 'Negele Airport' → 'Negele Borena Geda Airport'
 
-🕐 Staging last updated: 2026-12-21T14:34:08
-🕐 Production last updated: 2026-12-15T00:55:15
+🕐 Staging last updated: 2026-12-28T15:50:55
+🕐 Production last updated: 2026-12-21T14:34:08
 ------------------------------------------------------------
-📋 Total changes: 9
+📋 Total changes: 16
 💡 To release these changes, run: python3 release.py
